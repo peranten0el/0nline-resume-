@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.resume {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+.left {
+  width: 35%;
+  background: #a3a3a3;
+  color: white;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.left h2 {
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 65%;
+  padding: 40px;
+  color: #333;
+}
+
+/* HEADER (Dark Bar) */
+.header {
+  background: #4d4d4d;
+  color: white;
+  padding: 25px;
+  margin: -40px -40px 30px -40px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #ccc;
+}
+
+/* CONTENT SECTIONS */
+.section {
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #2a3d45;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.section h2::before {
+  content: "➤";
+  color: #2a3d45;
+  margin-right: 6px;
+}
+
+.section p,
+.section ul {
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li::before {
+  content: "• ";
+  color: #2a3d45;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .resume {
+    flex-direction: column;
+  }
+  .left, .right {
+    width: 100%;
+  }
+  .header {
+    margin: -40px 0 30px 0;
+  }
+}
